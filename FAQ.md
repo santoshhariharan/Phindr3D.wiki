@@ -5,6 +5,9 @@
 * Phindr3D requires Matlab with "Image Processing and Statistics” and “Machine Learning” toolboxes installed when executed from the code. Download the repository and add it to your Matlab path.
 * You can also run the [**stand-alone executable programs**](https://github.com/santoshhariharan/Phindr3D/tree/main/Executables) (if not already installed, you will be asked to install the Matlab runtime). The stand-alone program requires Windows. We have tested it to run on Windows 10 and virtual Windows Server 2016 / 2019.
 
+#### :microscope: How do I use Phindr3D?
+* Please consult the [**manual**](https://github.com/santoshhariharan/Phindr3D/tree/main/Manuals).
+
 #### :microscope: Does Phindr3D run on Mac?
 * We haven't thoroughly tested this, but it should run fine from within Matlab on a Mac.
 
