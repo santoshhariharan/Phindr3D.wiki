@@ -1,13 +1,13 @@
 ## Welcome to the FAQ page. Here we list some of the common questions regarding Phindr3D:
 
-#### What are the requirements for running Phindr3D?
+#### :microscope: What are the requirements for running Phindr3D?
 Phindr3D runs on a standard office PC or laptop. It does not require a lot of RAM or specific GPU's. Phindr3D requires Matlab with "Image Processing and Statistics” and “Machine Learning” toolboxes installed when executed from the code. You can also run the stand-alone executable programs (if no already installed, you will be asked to install the Matlab runtime). The stand-alone program requires Windows. We have tested it to run on Windows 10 and virtual Windows Server 2016 / 2019.
 
-#### Does Phindr3D run on Mac?
+#### :microscope: Does Phindr3D run on Mac?
 We haven't thoroughly tested this, but it should run fine from within Matlab.
 
-#### Can we use Phindr3D for 3D Tissue analysis?
+#### :microscope: Can I use Phindr3D for 3D Tissue analysis?
 As far as we can tell, Phindr3D should be able to analyze multi-stained 3D tissues. We would love to hear from you about its performance.
 
-#### I want to segment organoids from a large image stack. What can I do?
+#### :microscope: I want to segment organoids from a large image stack. What can I do?
 Please use the "Phindr3D Organoid Contour Segmentation App" provided as Matlab code and stand-alone executable program for Windows (:point_right:LINK here:point_left:). Please see [**Figure 5**](https://journals.plos.org/ploscompbiol/article/figure?id=10.1371/journal.pcbi.1008630.g005) and the [**Materials & Methods Section**](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008630#sec009) of the PLOS Computational Biology Paper for details.
